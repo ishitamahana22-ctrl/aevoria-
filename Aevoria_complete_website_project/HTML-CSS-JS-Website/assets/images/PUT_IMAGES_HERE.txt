@@ -1,0 +1,1 @@
+Add your portfolio images in this folder. Then update image paths in index.html if needed.

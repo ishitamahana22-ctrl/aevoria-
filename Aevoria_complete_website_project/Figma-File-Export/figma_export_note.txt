@@ -1,0 +1,1 @@
+Figma-style SVG export included as requested. The working website is already converted into static HTML/CSS/JS and React project folders.

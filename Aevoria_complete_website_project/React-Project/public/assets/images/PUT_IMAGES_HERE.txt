@@ -1,0 +1,1 @@
+Add images here for React public assets. Use /assets/images/filename.jpg paths.

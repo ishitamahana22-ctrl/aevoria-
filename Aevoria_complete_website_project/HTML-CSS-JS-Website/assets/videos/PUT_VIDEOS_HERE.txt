@@ -1,0 +1,1 @@
+Add your portfolio videos in this folder. Then update video paths in index.html if needed.

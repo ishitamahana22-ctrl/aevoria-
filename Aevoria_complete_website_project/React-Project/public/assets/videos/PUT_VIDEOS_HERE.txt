@@ -1,0 +1,1 @@
+Add videos here for React public assets. Use /assets/videos/filename.mp4 paths.
